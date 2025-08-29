@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+python-dotenv
+httpx
+pydantic-settings
+python-multipart
+pydantic[email]
+mcp
+pytest
